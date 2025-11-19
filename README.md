@@ -1,10 +1,3 @@
-# AQI-Prediction-Using-Decision-Tree-and-Random-Forest-Regression
-
-Absolutely — here is a polished, complete **README.md** tailored specifically to your AQI Prediction (Decision Tree vs Random Forest) project.
-You can copy-paste this directly into your GitHub repository.
-
----
-
 # 📘 **Air Quality Index (AQI) Prediction Using Decision Tree & Random Forest Regression**
 
 This repository contains an AI regression project aimed at predicting the **annual Air Quality Index (AQI)** using **monthly AQI data** from the Kaggle *Air Quality Index* dataset.
@@ -14,17 +7,6 @@ Two machine learning models were developed, optimised, and compared:
 * 🌲 **Random Forest Regressor**
 
 The project demonstrates how tree-based machine learning models can provide accurate, low-cost support for environmental monitoring where physical sensors can be expensive to deploy and maintain.
-
----
-
-## 📁 **Project Structure**
-
-```
-├── data/                        # Dataset (if included)
-├── notebook/                    # Jupyter Notebook solution
-├── reports/                     # Project report documents
-├── README.md                    # Project documentation (this file)
-```
 
 ---
 
@@ -141,5 +123,3 @@ Random Forest provides a reliable, low-cost alternative to physical AQI monitori
 
 ---
 
-
-Just tell me what you’d like!
